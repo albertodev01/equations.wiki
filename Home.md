@@ -25,7 +25,7 @@ In addition, you can also find utilities to work with:
 
 The website hosted at this repository's <a href="https://albertodev01.github.io/equations/">GitHub Pages</a> contains the latest `dart doc` HTML documentation. For more information about solving equations and examples on how to use the classes from this package, check out the articles on the Wiki pages:
 
- - [Algebraic equations](https://github.com), for solving polynomial equations;
- - [Nonlinear equations](https://github.com), for solving nonlinear equations;
- - [Systems of equations](https://github.com), for solving systems of equations;
- - [Utilities](https://github.com), for working with matrices, evaluating integrals, interpolating data, and more.
+ - [Algebraic equations](https://github.com/albertodev01/equations/wiki/Algebraic-equations), for solving polynomial equations;
+ - [Nonlinear equations](https://github.com/albertodev01/equations/wiki/Nonlinear-equations), for solving nonlinear equations;
+ - [Systems of equations](https://github.com/albertodev01/equations/wiki/Systems-of-equations), for solving systems of equations;
+ - [Utilities](https://github.com/albertodev01/equations/wiki/Utilities), for working with matrices, evaluating integrals, interpolating data, and more.
